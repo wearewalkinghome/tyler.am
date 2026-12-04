@@ -53,6 +53,7 @@
 
   main { position: relative; z-index: 2; min-height: 100vh; min-height: 100svh; max-width: 1320px; margin: 0 auto; padding: 40px 7vw; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; }
   header { font-size: 13px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #1f150e; }
+  @media (min-width: 901px) { header { margin-left: calc(40px - max(0px, (100vw - 1320px) / 2) - 7vw); } }
 
   .block { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px; width: 100%; max-width: 420px; margin-left: -50px; }
   h1 { margin: 0; font-family: 'Marcellus', Georgia, serif; font-weight: 400; font-size: clamp(64px, 8.5vw, 124px); line-height: .88; letter-spacing: .04em; text-transform: uppercase; color: var(--ink);
