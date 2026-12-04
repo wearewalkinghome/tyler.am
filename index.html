@@ -176,7 +176,7 @@
         </div>
       </nav>
 
-      <form id="signup" action="https://wearewalkinghome.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <form id="signup" action="https://wearewalkinghome.substack.com/api/v1/free?nojs=true" method="post" target="ss-sink">
         <input type="hidden" name="source" value="embed">
         <input type="hidden" name="first_url" value="https://tyler.am/">
         <input type="hidden" name="current_url" value="https://tyler.am/">
@@ -187,6 +187,7 @@
         <button type="submit">get updates</button>
       </form>
       <p class="status" id="status" role="status" aria-live="polite"></p>
+      <iframe name="ss-sink" title="" aria-hidden="true" tabindex="-1" style="display:none"></iframe>
     </section>
 
     <footer>
@@ -207,7 +208,7 @@ document.querySelectorAll('.btn.soon').forEach(function (a) {
   a.addEventListener('click', function (e) { e.preventDefault(); });
 });
 
-/* Email signup → submits straight to Substack (same form Substack's official embed uses); result opens in a new tab. */
+/* Email signup → submits straight to Substack (same form Substack's official embed uses); response goes to a hidden frame so the visitor stays here. */
 (function () {
   var form = document.getElementById('signup'), status = document.getElementById('status');
   form.addEventListener('submit', function () {
