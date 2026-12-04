@@ -176,7 +176,12 @@
         </div>
       </nav>
 
-      <form id="signup" action="https://wearewalkinghome.substack.com/subscribe" method="get" target="_blank">
+      <form id="signup" action="https://wearewalkinghome.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+        <input type="hidden" name="source" value="embed">
+        <input type="hidden" name="first_url" value="https://tyler.am/">
+        <input type="hidden" name="current_url" value="https://tyler.am/">
+        <input type="hidden" name="first_referrer" value="">
+        <input type="hidden" name="current_referrer" value="">
         <label class="sr" for="email">Email address for updates</label>
         <input id="email" name="email" type="email" required autocomplete="email" placeholder="your email, for updates">
         <button type="submit">get updates</button>
@@ -202,11 +207,11 @@ document.querySelectorAll('.btn.soon').forEach(function (a) {
   a.addEventListener('click', function (e) { e.preventDefault(); });
 });
 
-/* Email signup → opens Substack's subscribe page with the address pre-filled. */
+/* Email signup → submits straight to Substack (same form Substack's official embed uses); result opens in a new tab. */
 (function () {
   var form = document.getElementById('signup'), status = document.getElementById('status');
   form.addEventListener('submit', function () {
-    status.textContent = 'one more step — click Subscribe in the tab that just opened.';
+    status.textContent = 'thanks — check your inbox to confirm.';
     setTimeout(function () { form.reset(); }, 400);
   });
 })();
