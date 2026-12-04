@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>tyler.am — musings on sound and moving light</title>
-<meta name="description" content="Music as walking home, along with films and photographs. Listen, watch, and follow along.">
+<meta name="description" content="musings on sound and moving light.">
 <link rel="canonical" href="https://tyler.am/">
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -17,14 +17,14 @@
 <meta property="og:url" content="https://tyler.am/">
 <meta property="og:site_name" content="tyler.am">
 <meta property="og:title" content="tyler.am — musings on sound and moving light">
-<meta property="og:description" content="Music as walking home, plus films and photographs.">
+<meta property="og:description" content="musings on sound and moving light.">
 <meta property="og:image" content="https://tyler.am/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Prism light across paper">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="tyler.am — musings on sound and moving light">
-<meta name="twitter:description" content="Music as walking home, plus films and photographs.">
+<meta name="twitter:description" content="musings on sound and moving light.">
 <meta name="twitter:image" content="https://tyler.am/og-image.jpg">
 
 <link rel="preload" href="/prism.jpg" as="image">
@@ -64,7 +64,7 @@
     0%,100% { text-shadow: -2px 0 rgba(60,130,255,.55), 2px 0 rgba(255,70,40,.55), 0 1px 30px rgba(255,248,230,.45); }
     50% { text-shadow: -4px 1px rgba(60,130,255,.42), 4px -1px rgba(255,70,40,.42), 0 0 2px rgba(120,230,170,.35), 0 1px 30px rgba(255,248,230,.45); }
   }
-  .tagline { margin: 0; font-family: 'Marcellus', Georgia, serif; font-size: 26px; line-height: 1.35; color: #24170f; text-shadow: 0 1px 16px rgba(255,248,230,.5); }
+  .tagline { margin: 0; font-family: 'Marcellus', Georgia, serif; font-size: min(26px, calc((100vw - 48px) / 16.4)); white-space: nowrap; line-height: 1.35; color: #24170f; text-shadow: 0 1px 16px rgba(255,248,230,.5); }
 
   .icons { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px; width: 100%; margin-top: 4px; }
   .group { display: flex; gap: 8px; }
@@ -101,7 +101,6 @@
     .copy { color: #f3eadc; text-shadow: 0 1px 10px rgba(10,8,20,.7); }
   }
   @media (max-width: 420px) {
-    .tagline { font-size: 22px; }
     .icons { gap: 10px; }
     .group { gap: 6px; }
     .btn { width: 48px; height: 48px; }
